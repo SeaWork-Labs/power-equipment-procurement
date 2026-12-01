@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "电力设备采购商机"
+display_name_en: "Power Equipment Procurement Opportunities"
+short_description: "查询电力设备采购公告候选，区分设备品类、供货边界、采购阶段和原文核验状态"
+description: "围绕电力设备及用户指定品类整理采购公告，不将施工、维保或废旧处置直接当供货机会，不推定型号参数、数量、技术合格或投标资格。"
+default_prompt: "使用 $power-equipment-procurement 查询电力设备采购商机，先按默认首页范围整理并保留原文来源。"
+examples_zh:
+- "查近30天全国“电力设备”采购商机，先给我第一页。"
+- "查广东近30天的变压器和开关柜采购公告，设备类别分开标注。"
+- "整理我提供的电力设备采购公告，提取设备品类、型号数量、金额口径和待核验事项。"
+examples_en:
+- "Find nationwide power equipment procurement notices from the last 30 days and show only the first page."
+- "Find transformer and switchgear procurement notices in Guangdong from the last 30 days and label equipment categories separately."
+- "Organize my power equipment procurement notices by equipment category, disclosed models and quantities, amount basis, and items requiring verification."
+interface:
+  display_name: "电力设备采购商机"
+  short_description: "查询电力设备采购公告候选，区分设备品类、供货边界、采购阶段和原文核验状态"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $power-equipment-procurement 查询电力设备采购商机，先按默认首页范围整理并保留原文来源。"
